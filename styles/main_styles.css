@@ -3,4 +3,10 @@ body {
     color: maroon;
 }
 
+
 li { color: darkgreen;}
+
+footer {
+    font-size: small;
+    color: grey;
+}
